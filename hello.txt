@@ -1,0 +1,4 @@
+Flower observation counts {{ species }}:
+{% for c in counts -%}
+{{ c }}: {{ counts[c]}}
+{% endfor %}
